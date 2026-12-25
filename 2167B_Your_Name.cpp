@@ -20,8 +20,8 @@ int main(){
      for(int i=0;i<26;i++){
          if(count1[i]!=count2[i])
             answer=false;
-     } if(answer==true) cout<<"YES";
-       else cout<<"NO";
+     } if(answer==true) cout<<"YES"<<endl;
+       else cout<<"NO"<<endl;
        n--;
     }
     return 0;
